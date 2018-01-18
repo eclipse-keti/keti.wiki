@@ -1,4 +1,3 @@
-# Obligations in Keti
 ### Definition
 Obligation augments the interface contract between the policy engine (PDP) and enforcement point (PEP).  In addition to the actual access decision of either “Permit” or “Deny”, the policy engine may return some supplementary information to the enforcement point in the form of an Obligation. Obligations are a set of operations that must be performed by the PEP in conjunction with an authorization decision, e.g., “Permit, and in addition fulfill the indicated Obligation(s)” or, alternatively: “Deny, and in addition fulfill the indicated Obligation(s)”.  If the PEP does not understand, or cannot fulfill, any of the obligations, then it MUST act as if the PDP had returned a “Deny” authorization decision value.
 
